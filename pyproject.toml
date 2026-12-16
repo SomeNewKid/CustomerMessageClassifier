@@ -1,0 +1,49 @@
+[project]
+name = "customer-message-classifier"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "dspy",
+    "dspy[optuna]",
+    "joblib",
+    "scikit-learn",
+    "torch>=2.6",
+    "transformers==4.57.6",
+    "gliclass==0.1.17",
+    "sentencepiece",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pyright",
+    "pytest",
+    "ruff",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pyright]
+venvPath = "."
+venv = ".venv"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+
+[tool.ruff.lint]
+select = [
+    "E",
+    "F",
+    "I",
+    "B",
+    "UP",
+]

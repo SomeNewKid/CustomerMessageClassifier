@@ -1,0 +1,924 @@
+[
+    {
+        "message": "Where are my funds being sourced from?",
+        "original_intent": "verify_source_of_funds",
+        "original_classification": "account_management"
+    },
+    {
+        "message": "Is it possible to open an account for my children?",
+        "original_intent": "age_limit",
+        "original_classification": "account_management"
+    },
+    {
+        "message": "What things do I need to verify my identity?",
+        "original_intent": "verify_my_identity",
+        "original_classification": "account_management"
+    },
+    {
+        "message": "I would like to delete my account please.",
+        "original_intent": "terminate_account",
+        "original_classification": "account_management"
+    },
+    {
+        "message": "I am not satisfied with your company and would like to delete my accounts!",
+        "original_intent": "terminate_account",
+        "original_classification": "account_management"
+    },
+    {
+        "message": "I need the source of my funds verified. How do I do this?",
+        "original_intent": "verify_source_of_funds",
+        "original_classification": "account_management"
+    },
+    {
+        "message": "I am highly unsatisfied with this company and want to delete my account!",
+        "original_intent": "terminate_account",
+        "original_classification": "account_management"
+    },
+    {
+        "message": "What other methods are there to verify my identity?",
+        "original_intent": "why_verify_identity",
+        "original_classification": "account_management"
+    },
+    {
+        "message": "Is my country supported",
+        "original_intent": "country_support",
+        "original_classification": "account_management"
+    },
+    {
+        "message": "I do not remember the code, what should I do?",
+        "original_intent": "passcode_forgotten",
+        "original_classification": "account_management"
+    },
+    {
+        "message": "I do not wish to verify my identity.",
+        "original_intent": "why_verify_identity",
+        "original_classification": "account_management"
+    },
+    {
+        "message": "Do you have a list of countries you operate in?",
+        "original_intent": "country_support",
+        "original_classification": "account_management"
+    },
+    {
+        "message": "I would like to verify the source of my money",
+        "original_intent": "verify_source_of_funds",
+        "original_classification": "account_management"
+    },
+    {
+        "message": "What is the point of an identity check?",
+        "original_intent": "why_verify_identity",
+        "original_classification": "account_management"
+    },
+    {
+        "message": "How do I change my address?",
+        "original_intent": "edit_personal_details",
+        "original_classification": "account_management"
+    },
+    {
+        "message": "I wish to close my account. I do not like the service you provide.",
+        "original_intent": "terminate_account",
+        "original_classification": "account_management"
+    },
+    {
+        "message": "Can I use my account without verifying my identity?",
+        "original_intent": "why_verify_identity",
+        "original_classification": "account_management"
+    },
+    {
+        "message": "The app doesn't know it's me.",
+        "original_intent": "unable_to_verify_identity",
+        "original_classification": "account_management"
+    },
+    {
+        "message": "Is there a way to reset my passcode?",
+        "original_intent": "passcode_forgotten",
+        "original_classification": "account_management"
+    },
+    {
+        "message": "What's the minimum age for opening an account?",
+        "original_intent": "age_limit",
+        "original_classification": "account_management"
+    },
+    {
+        "message": "My card has not arrived yet, where is it?",
+        "original_intent": "card_arrival",
+        "original_classification": "card_orders_and_delivery"
+    },
+    {
+        "message": "I was expecting my new card and am wondering why I haven't received it yet?",
+        "original_intent": "card_arrival",
+        "original_classification": "card_orders_and_delivery"
+    },
+    {
+        "message": "If I need more cards, are there any fees?",
+        "original_intent": "getting_spare_card",
+        "original_classification": "card_orders_and_delivery"
+    },
+    {
+        "message": "Are there restrictions for ordering extra cards?",
+        "original_intent": "getting_spare_card",
+        "original_classification": "card_orders_and_delivery"
+    },
+    {
+        "message": "How long will it take to get to me?",
+        "original_intent": "card_delivery_estimate",
+        "original_classification": "card_orders_and_delivery"
+    },
+    {
+        "message": "How long until my card is delivered?",
+        "original_intent": "card_delivery_estimate",
+        "original_classification": "card_orders_and_delivery"
+    },
+    {
+        "message": "Is the PIN delivered separately?",
+        "original_intent": "get_physical_card",
+        "original_classification": "card_orders_and_delivery",
+        "alternative_classification": "card_setup_and_use"
+    },
+    {
+        "message": "How would I go about getting a second card?",
+        "original_intent": "getting_spare_card",
+        "original_classification": "card_orders_and_delivery"
+    },
+    {
+        "message": "Where can I obtain my virtual card?",
+        "original_intent": "getting_virtual_card",
+        "original_classification": "card_orders_and_delivery"
+    },
+    {
+        "message": "Can it be delivered by a specific date?",
+        "original_intent": "card_delivery_estimate",
+        "original_classification": "card_orders_and_delivery"
+    },
+    {
+        "message": "How long should my new card take to arrive?",
+        "original_intent": "card_arrival",
+        "original_classification": "card_orders_and_delivery"
+    },
+    {
+        "message": "My card is very close to expiring. When can I order a new one and how do I do so?",
+        "original_intent": "card_about_to_expire",
+        "original_classification": "card_orders_and_delivery"
+    },
+    {
+        "message": "My card still hasn't arrived after 2 weeks. Is it lost?",
+        "original_intent": "card_arrival",
+        "original_classification": "card_orders_and_delivery"
+    },
+    {
+        "message": "I'm starting to think my card is lost because it still hasn't arrived, can you help?",
+        "original_intent": "card_arrival",
+        "original_classification": "card_orders_and_delivery"
+    },
+    {
+        "message": "Is there tracking info available?",
+        "original_intent": "card_arrival",
+        "original_classification": "card_orders_and_delivery"
+    },
+    {
+        "message": "I'm still waiting on my card to be delivered.",
+        "original_intent": "card_arrival",
+        "original_classification": "card_orders_and_delivery"
+    },
+    {
+        "message": "Is it possible for me to get a virtual card?",
+        "original_intent": "getting_virtual_card",
+        "original_classification": "card_orders_and_delivery"
+    },
+    {
+        "message": "Where can I get a virtual card?",
+        "original_intent": "getting_virtual_card",
+        "original_classification": "card_orders_and_delivery"
+    },
+    {
+        "message": "I want to get a disposable virtual card.",
+        "original_intent": "get_disposable_virtual_card",
+        "original_classification": "card_orders_and_delivery"
+    },
+    {
+        "message": "I did not get my card yet, is it lost?",
+        "original_intent": "card_arrival",
+        "original_classification": "card_orders_and_delivery"
+    },
+    {
+        "message": "Who accepts my card?",
+        "original_intent": "card_acceptance",
+        "original_classification": "card_setup_and_use"
+    },
+    {
+        "message": "What places will accept my card for payment?",
+        "original_intent": "card_acceptance",
+        "original_classification": "card_setup_and_use"
+    },
+    {
+        "message": "I need to create several disposable cards per day.",
+        "original_intent": "disposable_card_limits",
+        "original_classification": "card_setup_and_use",
+        "alternative_classification": "card_orders_and_delivery"
+    },
+    {
+        "message": "The card I have doesn't work.",
+        "original_intent": "card_not_working",
+        "original_classification": "card_setup_and_use"
+    },
+    {
+        "message": "Why can't I get my virtual card to work?",
+        "original_intent": "virtual_card_not_working",
+        "original_classification": "card_setup_and_use"
+    },
+    {
+        "message": "My card won't work.",
+        "original_intent": "card_not_working",
+        "original_classification": "card_setup_and_use"
+    },
+    {
+        "message": "I entered the wrong pin too many times and now I am blocked.  Help me unblock!",
+        "original_intent": "pin_blocked",
+        "original_classification": "card_setup_and_use"
+    },
+    {
+        "message": "Are there any hindrances to using a disposable virtual card?",
+        "original_intent": "disposable_card_limits",
+        "original_classification": "card_setup_and_use"
+    },
+    {
+        "message": "Do you know where my card will be accepted?",
+        "original_intent": "card_acceptance",
+        "original_classification": "card_setup_and_use"
+    },
+    {
+        "message": "Contactless isn't working for me",
+        "original_intent": "contactless_not_working",
+        "original_classification": "card_setup_and_use"
+    },
+    {
+        "message": "Please, activate my card",
+        "original_intent": "activate_my_card",
+        "original_classification": "card_setup_and_use"
+    },
+    {
+        "message": "How many times can I use the disposable virtual card I have?",
+        "original_intent": "disposable_card_limits",
+        "original_classification": "card_setup_and_use"
+    },
+    {
+        "message": "Are you able to explain the restrictions of the disposable cards?",
+        "original_intent": "disposable_card_limits",
+        "original_classification": "card_setup_and_use"
+    },
+    {
+        "message": "My pins seems to be blocked, can you unblock it please",
+        "original_intent": "pin_blocked",
+        "original_classification": "card_setup_and_use"
+    },
+    {
+        "message": "What do I do if the bank machine won't accept my PIN attempts anymore?",
+        "original_intent": "pin_blocked",
+        "original_classification": "card_setup_and_use"
+    },
+    {
+        "message": "Does every place of business accept this card?",
+        "original_intent": "card_acceptance",
+        "original_classification": "card_setup_and_use"
+    },
+    {
+        "message": "What is the limit to disposable cards you can have?",
+        "original_intent": "disposable_card_limits",
+        "original_classification": "card_setup_and_use"
+    },
+    {
+        "message": "Why can't I use my virtual card for subscription services?",
+        "original_intent": "virtual_card_not_working",
+        "original_classification": "card_setup_and_use"
+    },
+    {
+        "message": "Can you explain the virtual cards limit?",
+        "original_intent": "disposable_card_limits",
+        "original_classification": "card_setup_and_use"
+    },
+    {
+        "message": "What can you do to unblock my pin?",
+        "original_intent": "pin_blocked",
+        "original_classification": "card_setup_and_use"
+    },
+    {
+        "message": "It looks like this week I was double charged for a couple things. Is there any way that you can look into this for me and return the double charged items back to my card?",
+        "original_intent": "transaction_charged_twice",
+        "original_classification": "card_payments"
+    },
+    {
+        "message": "There's a refund missing from my statement",
+        "original_intent": "Refund_not_showing_up",
+        "original_classification": "card_payments"
+    },
+    {
+        "message": "Why am I being charged twice fro a restaurant?",
+        "original_intent": "transaction_charged_twice",
+        "original_classification": "card_payments"
+    },
+    {
+        "message": "The incorrect rate was used in my foreign purchase",
+        "original_intent": "card_payment_wrong_exchange_rate",
+        "original_classification": "card_payments",
+        "alternative_classification": "currency_exchange"
+    },
+    {
+        "message": "I still haven't seen a refund on my account",
+        "original_intent": "Refund_not_showing_up",
+        "original_classification": "card_payments"
+    },
+    {
+        "message": "What is the fee charged with this card payment?",
+        "original_intent": "card_payment_fee_charged",
+        "original_classification": "card_payments"
+    },
+    {
+        "message": "Why is my card payment showing as pending?",
+        "original_intent": "pending_card_payment",
+        "original_classification": "card_payments"
+    },
+    {
+        "message": "What does it mean by pending payment?",
+        "original_intent": "pending_card_payment",
+        "original_classification": "card_payments"
+    },
+    {
+        "message": "I need to cancel a purchase I made.",
+        "original_intent": "request_refund",
+        "original_classification": "card_payments"
+    },
+    {
+        "message": "Why is your exchange rate for my card payment wrong",
+        "original_intent": "card_payment_wrong_exchange_rate",
+        "original_classification": "card_payments",
+        "alternative_classification": "currency_exchange"
+    },
+    {
+        "message": "I've just come back from an eating holiday in the USA and Canada and have SO many pending and duplicated transactions on my account.  I think there is something wrong, can you look in to it please?",
+        "original_intent": "transaction_charged_twice",
+        "original_classification": "card_payments"
+    },
+    {
+        "message": "I'm quite confused as to what is going on. There is some odd extra pound charge on my statement in the app that's just listed as pending and doesn't go away since a couple days.",
+        "original_intent": "extra_charge_on_statement",
+        "original_classification": "card_payments"
+    },
+    {
+        "message": "Why do you keep declining my payment? I tried several times already with this card and it's just not working",
+        "original_intent": "declined_card_payment",
+        "original_classification": "card_payments"
+    },
+    {
+        "message": "I payed with a card and was charged an extra fee",
+        "original_intent": "card_payment_fee_charged",
+        "original_classification": "card_payments"
+    },
+    {
+        "message": "I noticed an extra $1 charge on my statement, can you tell me why that is?",
+        "original_intent": "extra_charge_on_statement",
+        "original_classification": "card_payments"
+    },
+    {
+        "message": "Still waiting on a refund.",
+        "original_intent": "Refund_not_showing_up",
+        "original_classification": "card_payments"
+    },
+    {
+        "message": "I made a payment that got charged twice instead of once.",
+        "original_intent": "transaction_charged_twice",
+        "original_classification": "card_payments"
+    },
+    {
+        "message": "I asked for a refund last week but nothing has happened yet, can you help me please?",
+        "original_intent": "Refund_not_showing_up",
+        "original_classification": "card_payments"
+    },
+    {
+        "message": "How do I get refunded?",
+        "original_intent": "request_refund",
+        "original_classification": "card_payments"
+    },
+    {
+        "message": "How can I check the exchange rate applied to my transaction?",
+        "original_intent": "card_payment_wrong_exchange_rate",
+        "original_classification": "card_payments",
+        "alternative_classification": "currency_exchange"
+    },
+    {
+        "message": "My card was taken by the ATM.",
+        "original_intent": "card_swallowed",
+        "original_classification": "cash_withdrawals"
+    },
+    {
+        "message": "My ATM got stuck and I'm not sure what to do.",
+        "original_intent": "card_swallowed",
+        "original_classification": "cash_withdrawals"
+    },
+    {
+        "message": "The see the rate applied to my transaction was wrong at the atm.",
+        "original_intent": "wrong_exchange_rate_for_cash_withdrawal",
+        "original_classification": "cash_withdrawals",
+        "alternative_classification": "currency_exchange"
+    },
+    {
+        "message": "What do I do if the ATM ate my card?",
+        "original_intent": "card_swallowed",
+        "original_classification": "cash_withdrawals"
+    },
+    {
+        "message": "Why did I only get $20 when I tried to get $100",
+        "original_intent": "wrong_amount_of_cash_received",
+        "original_classification": "cash_withdrawals"
+    },
+    {
+        "message": "The ATM didn't let me get any cash",
+        "original_intent": "declined_cash_withdrawal",
+        "original_classification": "cash_withdrawals"
+    },
+    {
+        "message": "What is this charge on my account for a cash withdrawl?",
+        "original_intent": "cash_withdrawal_charge",
+        "original_classification": "cash_withdrawals"
+    },
+    {
+        "message": "Exchange rate for my cash withdrawal is wrong",
+        "original_intent": "wrong_exchange_rate_for_cash_withdrawal",
+        "original_classification": "cash_withdrawals",
+        "alternative_classification": "currency_exchange"
+    },
+    {
+        "message": "Where can I withdrawal my money?",
+        "original_intent": "atm_support",
+        "original_classification": "cash_withdrawals"
+    },
+    {
+        "message": "Why could I not choose cash at the ATM?",
+        "original_intent": "declined_cash_withdrawal",
+        "original_classification": "cash_withdrawals"
+    },
+    {
+        "message": "I withdrew some cash out of the ATM over the holiday. It seems that I was charged some outrageous fees. I would not have done that had I been aware of these outrageous charges!",
+        "original_intent": "wrong_exchange_rate_for_cash_withdrawal",
+        "original_classification": "cash_withdrawals"
+    },
+    {
+        "message": "The withdrawal was declined I am unsure as to why this happened?",
+        "original_intent": "declined_cash_withdrawal",
+        "original_classification": "cash_withdrawals"
+    },
+    {
+        "message": "Help!  The atm won't give me my card back.",
+        "original_intent": "card_swallowed",
+        "original_classification": "cash_withdrawals"
+    },
+    {
+        "message": "Hi, I was trying to use my card but it was declining by ATM. I have cross checked with two different ATMs but i was facing the same issue. Could you please check my account.",
+        "original_intent": "declined_cash_withdrawal",
+        "original_classification": "cash_withdrawals"
+    },
+    {
+        "message": "Are there any specific ATMs that this card can be used at?",
+        "original_intent": "atm_support",
+        "original_classification": "cash_withdrawals",
+        "alternative_classification": "card_setup_and_use"
+    },
+    {
+        "message": "At which ATMs can I use this card?",
+        "original_intent": "atm_support",
+        "original_classification": "cash_withdrawals",
+        "alternative_classification": "card_setup_and_use"
+    },
+    {
+        "message": "Where can I use this card at an ATM?",
+        "original_intent": "atm_support",
+        "original_classification": "cash_withdrawals",
+        "alternative_classification": "card_setup_and_use"
+    },
+    {
+        "message": "There was an error in exchange rate for my cash withdrawal",
+        "original_intent": "wrong_exchange_rate_for_cash_withdrawal",
+        "original_classification": "cash_withdrawals",
+        "alternative_classification": "currency_exchange"
+    },
+    {
+        "message": "Why is there an extra charge for money that was withdrawn?",
+        "original_intent": "cash_withdrawal_charge",
+        "original_classification": "cash_withdrawals"
+    },
+    {
+        "message": "I need the right foreign money, at the right rate, at ATMs, when I go abroad.",
+        "original_intent": "wrong_exchange_rate_for_cash_withdrawal",
+        "original_classification": "cash_withdrawals",
+        "alternative_classification": "currency_exchange"
+    },
+    {
+        "message": "My salary is received in the form of GBP. Do I need to do anything specific to configure this?",
+        "original_intent": "receiving_money",
+        "original_classification": "money_transfers",
+        "alternative_classification": "currency_exchange"
+    },
+    {
+        "message": "im not paying this transfer fee",
+        "original_intent": "transfer_fee_charged",
+        "original_classification": "money_transfers"
+    },
+    {
+        "message": "Someone transferred money to me and it doesn't show",
+        "original_intent": "pending_transfer",
+        "original_classification": "money_transfers"
+    },
+    {
+        "message": "How long does a transfer take to be confirmed?",
+        "original_intent": "pending_transfer",
+        "original_classification": "money_transfers"
+    },
+    {
+        "message": "How can I transfer funds from my bank to my top up account?",
+        "original_intent": "transfer_into_account",
+        "original_classification": "money_transfers",
+        "alternative_classification": "account_funding"
+    },
+    {
+        "message": "how long dies it take for transfers to reflect on my balance",
+        "original_intent": "transfer_timing",
+        "original_classification": "money_transfers"
+    },
+    {
+        "message": "Why did I get a transfer declined?",
+        "original_intent": "declined_transfer",
+        "original_classification": "money_transfers"
+    },
+    {
+        "message": "How long is it going to take for my funds to show in my account?",
+        "original_intent": "transfer_timing",
+        "original_classification": "money_transfers",
+        "alternative_classification": "account_funding"
+    },
+    {
+        "message": "I've now been trying to do a really standard transfer 5 times already. What's going on, is your system broken or something?!",
+        "original_intent": "failed_transfer",
+        "original_classification": "money_transfers"
+    },
+    {
+        "message": "Can I get paid in another currency?",
+        "original_intent": "receiving_money",
+        "original_classification": "money_transfers",
+        "alternative_classification": "currency_exchange"
+    },
+    {
+        "message": "Why did I get a message saying that my transfer is not possible?  I have done this before no problem.  Please fix.",
+        "original_intent": "beneficiary_not_allowed",
+        "original_classification": "money_transfers"
+    },
+    {
+        "message": "Can I cancel a transfer if is already processed?",
+        "original_intent": "cancel_transfer",
+        "original_classification": "money_transfers"
+    },
+    {
+        "message": "How do I send my account money through transfer?",
+        "original_intent": "transfer_into_account",
+        "original_classification": "money_transfers",
+        "alternative_classification": "account_funding"
+    },
+    {
+        "message": "What would the approximate delivery date be if I transferred something urgently to China?",
+        "original_intent": "transfer_timing",
+        "original_classification": "money_transfers"
+    },
+    {
+        "message": "I don't know what to do. Should I transfer funds. My account is out of money.",
+        "original_intent": "transfer_into_account",
+        "original_classification": "money_transfers",
+        "alternative_classification": "account_funding"
+    },
+    {
+        "message": "Why were there additional charges when transferring?",
+        "original_intent": "transfer_fee_charged",
+        "original_classification": "money_transfers"
+    },
+    {
+        "message": "I transferred my funds, why did it not go through?",
+        "original_intent": "failed_transfer",
+        "original_classification": "money_transfers"
+    },
+    {
+        "message": "Can you provide a reason as to why my transfer did not work?",
+        "original_intent": "failed_transfer",
+        "original_classification": "money_transfers"
+    },
+    {
+        "message": "Tell me how to cancel a transfer.",
+        "original_intent": "cancel_transfer",
+        "original_classification": "money_transfers"
+    },
+    {
+        "message": "Can I cancel my transaction?",
+        "original_intent": "cancel_transfer",
+        "original_classification": "money_transfers",
+        "alternative_classification": "card_payments"
+    },
+    {
+        "message": "I read about the auto-top up function, but can't find it in the app.",
+        "original_intent": "automatic_top_up",
+        "original_classification": "account_funding"
+    },
+    {
+        "message": "How do I get my top-up verification code?",
+        "original_intent": "verify_top_up",
+        "original_classification": "account_funding"
+    },
+    {
+        "message": "I did a top-up, but I'm not seeing it in my wallet yet.",
+        "original_intent": "topping_up_by_card",
+        "original_classification": "account_funding"
+    },
+    {
+        "message": "Is there a fee for transfer top-up?",
+        "original_intent": "top_up_by_bank_transfer_charge",
+        "original_classification": "account_funding",
+        "alternative_classification": "money_transfers"
+    },
+    {
+        "message": "What are the benefits to verifying the top-up?",
+        "original_intent": "verify_top_up",
+        "original_classification": "account_funding"
+    },
+    {
+        "message": "Can I top up using an international card",
+        "original_intent": "top_up_by_card_charge",
+        "original_classification": "account_funding"
+    },
+    {
+        "message": "It seems my top up is reverted?",
+        "original_intent": "top_up_reverted",
+        "original_classification": "account_funding"
+    },
+    {
+        "message": "Is cash good to top up with?",
+        "original_intent": "top_up_by_cash_or_cheque",
+        "original_classification": "account_funding"
+    },
+    {
+        "message": "How is the top-up card verified?",
+        "original_intent": "verify_top_up",
+        "original_classification": "account_funding"
+    },
+    {
+        "message": "When I top up what are the amoutn limits.",
+        "original_intent": "top_up_limits",
+        "original_classification": "account_funding"
+    },
+    {
+        "message": "Where's the money that got charged to my card? It's not showing up in my account balance",
+        "original_intent": "topping_up_by_card",
+        "original_classification": "account_funding",
+        "alternative_classification": "card_payments"
+    },
+    {
+        "message": "Will my friend be able to top off my account?",
+        "original_intent": "topping_up_by_card",
+        "original_classification": "account_funding"
+    },
+    {
+        "message": "How do I use auto top up?",
+        "original_intent": "automatic_top_up",
+        "original_classification": "account_funding"
+    },
+    {
+        "message": "My top up was denied in the app.",
+        "original_intent": "top_up_failed",
+        "original_classification": "account_funding"
+    },
+    {
+        "message": "Can I give my friends access to my account so they can top it up for me?",
+        "original_intent": "topping_up_by_card",
+        "original_classification": "account_funding"
+    },
+    {
+        "message": "Is there an additional charge for topping up using a European card?",
+        "original_intent": "top_up_by_card_charge",
+        "original_classification": "account_funding"
+    },
+    {
+        "message": "For what reason would a top up be reverted and returned to my account?",
+        "original_intent": "top_up_reverted",
+        "original_classification": "account_funding"
+    },
+    {
+        "message": "Why does top-up need verifying?",
+        "original_intent": "verify_top_up",
+        "original_classification": "account_funding"
+    },
+    {
+        "message": "Is there a limit on top-ups?",
+        "original_intent": "top_up_limits",
+        "original_classification": "account_funding"
+    },
+    {
+        "message": "Is it possible to tell if my top up has reverted?",
+        "original_intent": "top_up_reverted",
+        "original_classification": "account_funding"
+    },
+    {
+        "message": "What cards and currencies are supported?",
+        "original_intent": "supported_cards_and_currencies",
+        "original_classification": "currency_exchange"
+    },
+    {
+        "message": "Tell me how I can exchange between different currency.",
+        "original_intent": "exchange_via_app",
+        "original_classification": "currency_exchange"
+    },
+    {
+        "message": "What currencies is an exchange rate calculated in?",
+        "original_intent": "exchange_rate",
+        "original_classification": "currency_exchange"
+    },
+    {
+        "message": "To add money to my account, what currencies can I use?",
+        "original_intent": "supported_cards_and_currencies",
+        "original_classification": "currency_exchange",
+        "alternative_classification": "account_funding"
+    },
+    {
+        "message": "The exchange rate would be?",
+        "original_intent": "exchange_rate",
+        "original_classification": "currency_exchange"
+    },
+    {
+        "message": "Which cards and currencies do you support?",
+        "original_intent": "supported_cards_and_currencies",
+        "original_classification": "currency_exchange"
+    },
+    {
+        "message": "Can I hold money in other currencies?",
+        "original_intent": "fiat_currency_support",
+        "original_classification": "currency_exchange"
+    },
+    {
+        "message": "Do you accept exchanges to EUR?",
+        "original_intent": "fiat_currency_support",
+        "original_classification": "currency_exchange"
+    },
+    {
+        "message": "What currencies are used in your exchange?",
+        "original_intent": "fiat_currency_support",
+        "original_classification": "currency_exchange"
+    },
+    {
+        "message": "I need AUD not GBP, how do I change it?",
+        "original_intent": "exchange_via_app",
+        "original_classification": "currency_exchange"
+    },
+    {
+        "message": "I will need to exchange currencies frequently, will I be able to get a discount?",
+        "original_intent": "exchange_charge",
+        "original_classification": "currency_exchange"
+    },
+    {
+        "message": "How do I exchange my GBP to AUD?",
+        "original_intent": "exchange_via_app",
+        "original_classification": "currency_exchange"
+    },
+    {
+        "message": "whats your exchange rate",
+        "original_intent": "exchange_charge",
+        "original_classification": "currency_exchange"
+    },
+    {
+        "message": "What options do I have for holding currencies?",
+        "original_intent": "fiat_currency_support",
+        "original_classification": "currency_exchange"
+    },
+    {
+        "message": "What is accepted in regards to cards and currencies?",
+        "original_intent": "supported_cards_and_currencies",
+        "original_classification": "currency_exchange"
+    },
+    {
+        "message": "Will this app exchange currencies?",
+        "original_intent": "exchange_via_app",
+        "original_classification": "currency_exchange"
+    },
+    {
+        "message": "What is the cost for an exchange fee?",
+        "original_intent": "exchange_charge",
+        "original_classification": "currency_exchange"
+    },
+    {
+        "message": "If I need GBP instead of AUD what do I do?",
+        "original_intent": "exchange_via_app",
+        "original_classification": "currency_exchange"
+    },
+    {
+        "message": "How do I change GBP to AUD?",
+        "original_intent": "exchange_via_app",
+        "original_classification": "currency_exchange"
+    },
+    {
+        "message": "Is there a fee to exchange foreign money?",
+        "original_intent": "exchange_charge",
+        "original_classification": "currency_exchange"
+    },
+    {
+        "message": "Even though it's late, I wanted to see about disputing a charge. I was just looking through my transactions over the past couple of months and noticed a pretty large amount that was not completed by me. Is this possibly something I can still do.",
+        "original_intent": "direct_debit_payment_not_recognised",
+        "original_classification": "security_and_fraud"
+    },
+    {
+        "message": "I think my identity has been stolen, can you check on unauthorized charges?",
+        "original_intent": "compromised_card",
+        "original_classification": "security_and_fraud"
+    },
+    {
+        "message": "Why is there a direct debit I didn't make showing in the app?",
+        "original_intent": "direct_debit_payment_not_recognised",
+        "original_classification": "security_and_fraud"
+    },
+    {
+        "message": "I lost my wallet today with all my credit cards. Will you please block the card and send a replacement?",
+        "original_intent": "lost_or_stolen_card",
+        "original_classification": "security_and_fraud"
+    },
+    {
+        "message": "my phone was taken! can you place cancel my account so no one uses it",
+        "original_intent": "lost_or_stolen_phone",
+        "original_classification": "security_and_fraud"
+    },
+    {
+        "message": "Freeze my account it's been hacked.",
+        "original_intent": "compromised_card",
+        "original_classification": "security_and_fraud"
+    },
+    {
+        "message": "Someone else used my card!",
+        "original_intent": "compromised_card",
+        "original_classification": "security_and_fraud"
+    },
+    {
+        "message": "I found a charge for a direct debit that was not made by me.",
+        "original_intent": "direct_debit_payment_not_recognised",
+        "original_classification": "security_and_fraud"
+    },
+    {
+        "message": "I see a cash withdrawal that I did not perform.",
+        "original_intent": "cash_withdrawal_not_recognised",
+        "original_classification": "security_and_fraud"
+    },
+    {
+        "message": "There is an error, the app says I made an ATM withdrawal and I didn't.",
+        "original_intent": "cash_withdrawal_not_recognised",
+        "original_classification": "security_and_fraud"
+    },
+    {
+        "message": "If I was mugged and lost everything, how do I access my account and app?",
+        "original_intent": "lost_or_stolen_phone",
+        "original_classification": "security_and_fraud"
+    },
+    {
+        "message": "There was a transaction from two weeks ago from a business that I don't know. I'm fairly certain it wasn't me who made it, but is it an option to trace it to confirm?",
+        "original_intent": "direct_debit_payment_not_recognised",
+        "original_classification": "security_and_fraud"
+    },
+    {
+        "message": "I think someone else is using my card.  There are transactions I didn't make.",
+        "original_intent": "compromised_card",
+        "original_classification": "security_and_fraud"
+    },
+    {
+        "message": "There is a direct debit that's not mine.",
+        "original_intent": "direct_debit_payment_not_recognised",
+        "original_classification": "security_and_fraud"
+    },
+    {
+        "message": "What should I do if I think someone is using my card.",
+        "original_intent": "compromised_card",
+        "original_classification": "security_and_fraud"
+    },
+    {
+        "message": "My card has been compromised",
+        "original_intent": "compromised_card",
+        "original_classification": "security_and_fraud"
+    },
+    {
+        "message": "I think someone is using my card to make transactions I don't remember.",
+        "original_intent": "compromised_card",
+        "original_classification": "security_and_fraud"
+    },
+    {
+        "message": "What should I do if I lost my card?",
+        "original_intent": "lost_or_stolen_card",
+        "original_classification": "security_and_fraud"
+    },
+    {
+        "message": "What can I do about some payments on my card I didn't make.  Please put a freeze on my card till we can figure this out.",
+        "original_intent": "card_payment_not_recognised",
+        "original_classification": "security_and_fraud"
+    },
+    {
+        "message": "What is the payment in my account that I did not do?",
+        "original_intent": "card_payment_not_recognised",
+        "original_classification": "security_and_fraud"
+    }
+]
